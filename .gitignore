@@ -1,0 +1,17 @@
+cat > .gitignore << 'EOF'
+# Pintos build outputs
+build/
+*.o
+*.d
+*.bin
+*.dsk
+*.img
+*.out
+*.output
+*.result
+*.errors
+
+# Editor
+.vscode/
+*.swp
+EOF
